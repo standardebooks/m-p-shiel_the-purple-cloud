@@ -52,7 +52,7 @@
 		<dc:source>https://www.gutenberg.org/ebooks/11229</dc:source>
 		<dc:source>https://catalog.hathitrust.org/Record/102680644</dc:source>
 		<meta property="schema:wordCount">102215</meta>
-		<meta property="schema:educationalLevel">54.8</meta>
+		<meta property="schema:educationalLevel">54.7</meta>
 		<link href="https://en.wikipedia.org/wiki/The_Purple_Cloud" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
 		<meta property="rdf:type" refines="#vcs-repository">http://schema.org/SoftwareSourceCode</meta>
